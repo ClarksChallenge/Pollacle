@@ -41,8 +41,9 @@ export default function Hero() {
         <Image
           src="/pollacle.png"
           alt="Pollacle purple octopus mascot"
-          width={450}
-          height={450}
+          width={675}
+          height={675}
+          className="w-full max-w-[450px] xl:max-w-[675px]"
           priority
         />
       </div>
