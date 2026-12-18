@@ -20,9 +20,9 @@ export default function NewsletterPage() {
         </p>
 
         <p className="mt-6 text-lg text-gray-700 leading-8">
-          We are building the next version of Pollacle and exploring new ways
-          for people to support causes, campaigns, creators, schools, and
-          community organizations.
+          We are building the next version of Pollacle: a survey rewards
+          platform where you answer each question once and your profile keeps
+          earning for you.
         </p>
 
         <div className="mt-10 bg-white rounded-2xl shadow p-8">
@@ -32,8 +32,8 @@ export default function NewsletterPage() {
           </h2>
 
           <p className="mt-4 text-gray-600 leading-7">
-            We are setting up our newsletter so we can share product updates,
-            new partnerships, campaign opportunities, and other Pollacle news.
+            We are setting up our newsletter so we can share launch dates,
+            early access invitations, and other Pollacle news.
           </p>
 
           <p className="mt-6 text-gray-600 leading-7">

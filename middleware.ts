@@ -16,11 +16,18 @@ export function middleware(request: NextRequest) {
   }
 
   // Lock creator/founder areas as well.
+  // Campaign/fundraiser routes are switched off for now while Pollacle
+  // moves to the Poll Earn survey model.
   const lockedPaths = [
     "/dashboard",
     "/founder",
     "/admin",
     "/edit",
+    "/fundraisers",
+    "/fundraiser",
+    "/f",
+    "/create",
+    "/api/fundraiser",
   ];
 
   const isLocked = lockedPaths.some(
@@ -49,6 +56,11 @@ export const config = {
     "/founder/:path*",
     "/admin/:path*",
     "/edit/:path*",
+    "/fundraisers/:path*",
+    "/fundraiser/:path*",
+    "/f/:path*",
+    "/create/:path*",
+    "/api/fundraiser/:path*",
     "/api/dev/impersonate/:path*",
   ],
 };

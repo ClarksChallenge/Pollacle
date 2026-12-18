@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Questions about Pollacle, partnerships, or starting a campaign? Email the Pollacle team.",
+    "Questions about Pollacle or partnerships? Email the Pollacle team.",
 };
 
 export default function ContactPage() {
@@ -18,8 +18,8 @@ export default function ContactPage() {
 
 
         <p className="mt-8 text-lg text-gray-700 leading-8">
-          Have questions about Pollacle, fundraising campaigns, partnerships, or
-          community support? We would love to hear from you.
+          Have questions about Pollacle, surveys, data partnerships, or getting
+          early access? We would love to hear from you.
         </p>
 
 

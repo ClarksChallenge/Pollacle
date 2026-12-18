@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "The terms for using Pollacle.",
+    "The terms for using the Pollacle Poll Earn survey rewards platform.",
 };
 
 export default function TermsPage() {
@@ -12,40 +12,68 @@ export default function TermsPage() {
       <div className="mx-auto max-w-4xl px-8 py-16">
         <h1 className="text-5xl font-bold text-purple-700">Terms of Service</h1>
 
+        <p className="mt-3 text-sm text-gray-600">Effective: December 18, 2026</p>
+
         <p className="mt-8 text-gray-700 leading-8">
           By using Pollacle, you agree to use the platform responsibly,
           comply with applicable laws, and provide accurate information when
-          creating, managing, or interacting with campaigns.
+          creating a profile or participating in surveys.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">
-          Campaigns and Fundraisers
+          Platform Description
         </h2>
 
         <p className="mt-4 text-gray-700 leading-8">
-          Campaign creators are responsible for the accuracy and legality of
-          the information, images, descriptions, and other content they submit
-          to Pollacle. Creators should not use the platform for fraudulent,
-          misleading, unlawful, or abusive purposes.
+          Pollacle is a survey rewards platform that lets users answer questions
+          once, maintain a reusable profile, receive matching survey
+          opportunities, and earn rewards for participating or keeping profile
+          information current.
         </p>
 
         <p className="mt-4 text-gray-700 leading-8">
-          Campaign information may be reviewed for compliance with Pollacle
-          guidelines. Pollacle reserves the right to restrict, suspend, or
-          remove campaigns or content that violate these Terms or present a
-          risk to users, partners, or the integrity of the platform.
+          Pollacle may operate as an intermediate platform for survey providers,
+          researchers, brands, agencies, and users. Features, survey
+          availability, and reward programs may be added, modified, suspended,
+          or discontinued.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">
-          Community Participation
+          Eligibility and Accounts
         </h2>
 
         <p className="mt-4 text-gray-700 leading-8">
-          Pollacle is designed to connect campaigns with people,
-          organizations, and partners who may wish to provide support.
-          Participation in any support opportunity is voluntary and may be
-          subject to additional requirements or terms provided for that
-          opportunity.
+          You must provide accurate account and profile information and keep it
+          up to date. You may need to meet age, location, identity, or other
+          eligibility requirements for a survey or reward. You are responsible
+          for maintaining the security of your account and for activity
+          performed through it.
+        </p>
+
+        <h2 className="mt-10 text-2xl font-bold text-gray-900">
+          Surveys and Rewards
+        </h2>
+
+        <p className="mt-4 text-gray-700 leading-8">
+          Survey invitations, qualification criteria, reward amounts, quotas,
+          completion requirements, and payout methods are determined by
+          Pollacle or its partners and may change or end at any time.
+        </p>
+
+        <p className="mt-4 text-gray-700 leading-8">
+          Reward offers are not guaranteed. A reward may be delayed, denied,
+          reversed, or withheld where required verification is incomplete,
+          fraudulent or manipulated activity is suspected, a survey is not
+          completed as required, a provider rejects invalid participation, or
+          applicable law requires it.
+        </p>
+
+        <p className="mt-4 text-gray-700 leading-8">
+          Pollacle may set minimum payout thresholds, taxes, identity
+          verification requirements, payment-provider terms, expiration periods,
+          or account restrictions. Any applicable cash value or tax
+          reporting obligation remains subject to law and will be communicated
+          where required.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">
@@ -60,13 +88,23 @@ export default function TermsPage() {
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">
-          No Guarantee of Support
+          Profile Information and Consent
         </h2>
 
         <p className="mt-4 text-gray-700 leading-8">
-          Creating or displaying a campaign on Pollacle does not guarantee
-          that a campaign will receive financial support, sponsorship,
-          partnerships, traffic, or any particular outcome.
+          You remain responsible for the accuracy of profile answers and must
+          not impersonate another person or provide false or manipulated
+          information. You may update or remove answers where the platform
+          provides the ability to do so.
+        </p>
+
+        <p className="mt-4 text-gray-700 leading-8">
+          By using matching and survey features, you authorize Pollacle to use
+          and share relevant profile data, survey responses, participation
+          records, and reward eligibility information with approved partners
+          for survey delivery, research, eligibility checks, reporting,
+          compliance, security, and reward fulfillment, subject to these Terms,
+          the Privacy Policy, and applicable law.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">
@@ -87,7 +125,7 @@ export default function TermsPage() {
           You may not use Pollacle to engage in fraud, impersonation,
           harassment, unlawful activity, distribution of malicious software,
           abuse of platform functionality, or activity intended to manipulate
-          campaign results or platform systems.
+          survey eligibility, responses, completion records, or rewards.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">
@@ -95,10 +133,10 @@ export default function TermsPage() {
         </h2>
 
         <p className="mt-4 text-gray-700 leading-8">
-          Users are responsible for evaluating campaigns and deciding whether
-          to participate in any support opportunity. Pollacle does not
-          independently guarantee the accuracy of every statement made by a
-          campaign creator.
+          Users are responsible for deciding whether to answer questions or
+          participate in surveys. Pollacle does not guarantee that every
+          survey, partner, research conclusion, or research opportunity is
+          error-free or suitable for a particular purpose.
         </p>
 
         <h2 className="mt-10 text-2xl font-bold text-gray-900">

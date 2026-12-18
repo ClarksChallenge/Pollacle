@@ -1,8 +1,9 @@
 import Link from "next/link";
 
 const links = [
-  { href: "/fundraisers", label: "Browse Fundraisers" },
   { href: "/#how", label: "How It Works" },
+  { href: "/#profile", label: "Answer Once" },
+  { href: "/#businesses", label: "For Businesses" },
   { href: "/about", label: "About" },
 ];
 
@@ -28,10 +29,10 @@ export default function Navbar() {
 
         <div className="flex items-center gap-4">
           <Link
-            href="/fundraisers"
+            href="/newsletter"
             className="hidden sm:inline-block bg-purple-700 hover:bg-purple-800 text-white px-5 py-2 rounded-xl font-semibold transition"
           >
-            Support a Fundraiser
+            Join the Waitlist
           </Link>
 
           <details className="relative md:hidden">
@@ -62,6 +63,12 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+              <Link
+                href="/newsletter"
+                className="block rounded-lg px-4 py-3 font-semibold text-purple-700 hover:bg-purple-50"
+              >
+                Join the Waitlist
+              </Link>
             </nav>
           </details>
         </div>

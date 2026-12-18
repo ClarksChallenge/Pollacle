@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Pollacle is a pre-launch fundraising platform for creators, schools, nonprofits, and sports teams. Learn what we are building and why.",
+    "Pollacle is a pre-launch survey rewards platform. Answer each question once, earn on surveys, and keep your profile current. Learn what we are building and why.",
 };
 
 export default function AboutPage() {
@@ -16,37 +17,48 @@ export default function AboutPage() {
         </h1>
 
         <p className="mt-8 text-lg text-gray-700 leading-8">
-          Pollacle is a fundraising and community-support platform designed
-          to help creators, schools, nonprofits, sports teams, and community
-          organizations build momentum around the goals that matter to them.
+          Pollacle is a survey rewards platform built around a simple idea:
+          you should only have to answer a question once. Your answers are
+          saved to a private profile and reused, so you are not asked the same
+          questions again on every survey.
         </p>
 
         <p className="mt-6 text-lg text-gray-700 leading-8">
-          We believe supporting a cause should not always require someone to
-          open their wallet. Pollacle is exploring reliable ways for people
-          to contribute through their time, participation, community action,
-          partnerships, and other meaningful opportunities.
+          Over time, we want to replace long, repetitive surveys with a quick
+          check-in. Every few months you confirm that your answers are still
+          correct, and companies that need that information pay for access to
+          it through a service, with you rewarded for keeping your profile
+          current.
         </p>
 
         <p className="mt-6 text-lg text-gray-700 leading-8">
-          As Pollacle evolves, we are focused on creating a clearer and more
-          dependable experience for both campaign creators and the people who
-          want to support them.
+          Your data stays under your control. You decide what to share, and you
+          can update or remove your answers whenever you want.
         </p>
 
         <div className="mt-10 bg-purple-50 rounded-2xl p-8">
-
-          <h2 className="text-2xl font-bold text-purple-700">
-            Our Mission
-          </h2>
-
+          <h2 className="text-2xl font-bold text-purple-700">Our Mission</h2>
           <p className="mt-4 text-gray-700 leading-7">
-            We believe fundraising should be accessible, transparent, and
-            community-driven. Pollacle is building new ways to connect
-            campaigns with people, organizations, and partners who want to
-            help create meaningful impact.
+            We believe people should be respected for their time and paid fairly
+            for their information. Pollacle is building a transparent,
+            consent-based way for people and the companies that need their
+            input to connect.
           </p>
+        </div>
 
+        <div className="mt-8 flex flex-wrap gap-4">
+          <Link
+            href="/newsletter"
+            className="rounded-xl bg-purple-700 px-6 py-3 font-semibold text-white transition hover:bg-purple-800"
+          >
+            Join the Waitlist
+          </Link>
+          <Link
+            href="/#how"
+            className="rounded-xl border border-purple-700 px-6 py-3 font-semibold text-purple-700 transition hover:bg-purple-50"
+          >
+            How It Works
+          </Link>
         </div>
 
       </div>

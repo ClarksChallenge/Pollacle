@@ -17,7 +17,7 @@ export default function Footer() {
 
 
           <p className="mt-4 text-gray-600 leading-7">
-            Support for creators, schools, nonprofits, and teams.
+            Poll Earn. Answer once, earn on every survey.
           </p>
 
 
@@ -41,22 +41,24 @@ export default function Footer() {
 
 
             <Link
-              href="/fundraisers"
+              href="/#how"
               className="block hover:text-purple-700"
             >
-              Browse Fundraisers
+              How It Works
             </Link>
 
-
-
+            <Link
+              href="/newsletter"
+              className="block hover:text-purple-700"
+            >
+              Join the Waitlist
+            </Link>
             <Link
               href="/about"
               className="block hover:text-purple-700"
             >
               About Pollacle
             </Link>
-
-
 
            </div>
 

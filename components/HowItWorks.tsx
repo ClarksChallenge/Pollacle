@@ -1,15 +1,15 @@
 const steps = [
   {
-    title: "Find a Campaign",
-    body: "Discover creators, schools, nonprofits, and teams working toward a goal.",
+    title: "Build Your Profile",
+    body: "Answer a few questions at a time. Each answer is saved to your private profile, so you are never asked the same question twice.",
   },
   {
-    title: "Get Involved",
-    body: "Explore opportunities to support campaigns through participation and engagement.",
+    title: "Take Surveys That Fit",
+    body: "Surveys use the answers you have already given, so you are matched up front instead of screened out after 15 minutes.",
   },
   {
-    title: "Make an Impact",
-    body: "Help campaigns build momentum and move closer to their goals.",
+    title: "Earn and Stay Current",
+    body: "Get rewarded for the information you share. Every few months, confirm your answers are still right instead of starting over.",
   },
 ];
 
@@ -17,7 +17,7 @@ export default function HowItWorks() {
   return (
     <section id="how" className="max-w-6xl mx-auto px-8 py-20">
       <h2 className="text-4xl font-bold text-center text-purple-700">
-        How Pollacle Works
+        How it works
       </h2>
 
       <div className="grid md:grid-cols-3 gap-8 mt-14">

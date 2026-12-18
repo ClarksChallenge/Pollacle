@@ -20,12 +20,12 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Pollacle — Support Causes. Make an Impact.",
+    default: "Pollacle — Poll Earn.",
     template: "%s | Pollacle",
   },
 
   description:
-  "Pollacle is a pre-launch fundraising platform for creators, schools, nonprofits, and sports teams.",
+    "Pollacle is a pre-launch survey rewards platform. Answer each question once, earn on surveys, and keep your profile current without repeating yourself.",
 
   applicationName: "Pollacle",
 
@@ -46,17 +46,17 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Pollacle",
     images: [{ url: "/pollacle.png", alt: "Pollacle purple octopus mascot" }],
-    title: "Pollacle — Support Causes. Make an Impact.",
+    title: "Pollacle — Poll Earn.",
     description:
-      "Pollacle is a pre-launch fundraising platform for creators, schools, nonprofits, and sports teams.",
+      "Pollacle is a pre-launch survey rewards platform. Answer each question once, earn on surveys, and keep your profile current without repeating yourself.",
   },
 
   twitter: {
     card: "summary_large_image",
     images: ["/pollacle.png"],
-    title: "Pollacle — Support Causes. Make an Impact.",
+    title: "Pollacle — Poll Earn.",
     description:
-      "Pollacle is a pre-launch fundraising platform for creators, schools, nonprofits, and sports teams.",
+      "Pollacle is a pre-launch survey rewards platform. Answer each question once, earn on surveys, and keep your profile current without repeating yourself.",
   },
 };
 
@@ -70,7 +70,7 @@ const structuredData = {
       url: siteUrl,
       logo: `${siteUrl}/favicon.svg`,
       description:
-        "Pollacle is a pre-launch fundraising platform for creators, schools, nonprofits, and sports teams.",
+        "Pollacle is a pre-launch survey rewards platform. Answer each question once, earn on surveys, and keep your profile current without repeating yourself.",
     },
     {
       "@type": "WebSite",
@@ -78,7 +78,7 @@ const structuredData = {
       name: "Pollacle",
       url: siteUrl,
       description:
-        "Pollacle helps people support creators, schools, nonprofits, and sports teams.",
+        "Pollacle lets people answer each survey question once and earn from a profile that stays current.",
       publisher: {
         "@id": `${siteUrl}/#organization`,
       },
